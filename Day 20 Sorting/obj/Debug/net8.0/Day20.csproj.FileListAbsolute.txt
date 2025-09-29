@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\bin\Debug\net8.0\Day20.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\bin\Debug\net8.0\Day20.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\bin\Debug\net8.0\Day20.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\bin\Debug\net8.0\Day20.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\bin\Debug\net8.0\Day20.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\refint\Day20.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\Day20.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 20 Sorting\obj\Debug\net8.0\ref\Day20.dll

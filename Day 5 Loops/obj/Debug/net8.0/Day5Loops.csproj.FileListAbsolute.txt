@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\bin\Debug\net8.0\Day5Loops.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\bin\Debug\net8.0\Day5Loops.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\bin\Debug\net8.0\Day5Loops.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\bin\Debug\net8.0\Day5Loops.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\bin\Debug\net8.0\Day5Loops.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\refint\Day5Loops.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\Day5Loops.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 5 Loops\obj\Debug\net8.0\ref\Day5Loops.dll

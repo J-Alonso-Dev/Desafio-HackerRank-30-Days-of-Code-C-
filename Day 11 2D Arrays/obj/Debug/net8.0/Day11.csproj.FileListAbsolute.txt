@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\bin\Debug\net8.0\Day11.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\bin\Debug\net8.0\Day11.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\bin\Debug\net8.0\Day11.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\bin\Debug\net8.0\Day11.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\bin\Debug\net8.0\Day11.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\refint\Day11.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\Day11.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 11 2D Arrays\obj\Debug\net8.0\ref\Day11.dll

@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\bin\Debug\net8.0\Day26.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\bin\Debug\net8.0\Day26.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\bin\Debug\net8.0\Day26.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\bin\Debug\net8.0\Day26.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\bin\Debug\net8.0\Day26.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\refint\Day26.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\Day26.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 26 Nested Logic\obj\Debug\net8.0\ref\Day26.dll

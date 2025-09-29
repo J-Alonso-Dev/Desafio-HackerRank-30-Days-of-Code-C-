@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\bin\Debug\net8.0\Day17.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\bin\Debug\net8.0\Day17.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\bin\Debug\net8.0\Day17.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\bin\Debug\net8.0\Day17.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\bin\Debug\net8.0\Day17.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\refint\Day17.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\Day17.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 17 More Exceptions\obj\Debug\net8.0\ref\Day17.dll

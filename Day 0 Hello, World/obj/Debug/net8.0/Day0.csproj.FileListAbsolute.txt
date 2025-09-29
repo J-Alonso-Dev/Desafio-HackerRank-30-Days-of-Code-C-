@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\bin\Debug\net8.0\Day0.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\bin\Debug\net8.0\Day0.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\bin\Debug\net8.0\Day0.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\bin\Debug\net8.0\Day0.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\bin\Debug\net8.0\Day0.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\refint\Day0.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\Day0.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 0 Hello, World\obj\Debug\net8.0\ref\Day0.dll

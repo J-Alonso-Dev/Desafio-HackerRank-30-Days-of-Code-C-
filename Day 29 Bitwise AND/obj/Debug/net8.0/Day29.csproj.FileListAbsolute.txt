@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\bin\Debug\net8.0\Day29.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\bin\Debug\net8.0\Day29.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\bin\Debug\net8.0\Day29.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\bin\Debug\net8.0\Day29.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\bin\Debug\net8.0\Day29.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\refint\Day29.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\Day29.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 29 Bitwise AND\obj\Debug\net8.0\ref\Day29.dll

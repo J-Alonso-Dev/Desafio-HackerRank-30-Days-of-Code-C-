@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\bin\Debug\net8.0\Day4.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\bin\Debug\net8.0\Day4.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\bin\Debug\net8.0\Day4.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\bin\Debug\net8.0\Day4.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\bin\Debug\net8.0\Day4.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\refint\Day4.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\Day4.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 4 Class vs Instance\obj\Debug\net8.0\ref\Day4.dll

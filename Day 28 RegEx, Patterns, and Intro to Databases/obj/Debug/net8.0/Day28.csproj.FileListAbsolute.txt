@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\bin\Debug\net8.0\Day28.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\bin\Debug\net8.0\Day28.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\bin\Debug\net8.0\Day28.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\bin\Debug\net8.0\Day28.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\bin\Debug\net8.0\Day28.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\refint\Day28.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\Day28.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 28 RegEx, Patterns, and Intro to Databases\obj\Debug\net8.0\ref\Day28.dll

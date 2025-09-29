@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\bin\Debug\net8.0\Day25.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\bin\Debug\net8.0\Day25.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\bin\Debug\net8.0\Day25.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\bin\Debug\net8.0\Day25.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\bin\Debug\net8.0\Day25.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\refint\Day25.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\Day25.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 25 Running Time and Complexity\obj\Debug\net8.0\ref\Day25.dll

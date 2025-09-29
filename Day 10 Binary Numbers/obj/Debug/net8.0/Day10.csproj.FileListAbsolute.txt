@@ -1,0 +1,14 @@
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.AssemblyInfoInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.AssemblyInfo.cs
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.csproj.CoreCompileInputs.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\bin\Debug\net8.0\Day10.exe
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\bin\Debug\net8.0\Day10.deps.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\bin\Debug\net8.0\Day10.runtimeconfig.json
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\bin\Debug\net8.0\Day10.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\bin\Debug\net8.0\Day10.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\refint\Day10.dll
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.pdb
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\Day10.genruntimeconfig.cache
+C:\Users\jalon\Documents\Cursos\Desafio HackerRank 30 Days of Code C#\Day 10 Binary Numbers\obj\Debug\net8.0\ref\Day10.dll
